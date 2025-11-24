@@ -1,0 +1,171 @@
+.settings {
+	max-width: 600px;
+	margin: 0 auto;
+}
+
+.settings h2 {
+	margin-bottom: 24px;
+}
+
+.settings-section {
+	background-color: white;
+	border-radius: 8px;
+	padding: 16px;
+	margin-bottom: 16px;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.settings-section h3 {
+	font-size: 16px;
+	margin-bottom: 12px;
+	border-bottom: 2px solid #f0f0f0;
+	padding-bottom: 8px;
+}
+
+.section-description {
+	font-size: 13px;
+	color: #999;
+	margin-bottom: 12px;
+}
+
+.setting-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 8px 0;
+	border-bottom: 1px solid #f0f0f0;
+	font-size: 13px;
+}
+
+.setting-item:last-child {
+	border-bottom: none;
+}
+
+.setting-item span:first-child {
+	font-weight: 500;
+	color: #333;
+}
+
+.setting-item .status {
+	padding: 4px 8px;
+	border-radius: 4px;
+	font-size: 12px;
+	font-weight: 600;
+	color: white;
+}
+
+.setting-item .status.online {
+	background-color: #4caf50;
+}
+
+.setting-item .status.offline {
+	background-color: #f44336;
+}
+
+.storage-bar {
+	width: 100%;
+	height: 20px;
+	background-color: #f0f0f0;
+	border-radius: 10px;
+	overflow: hidden;
+	margin-bottom: 8px;
+}
+
+.storage-used {
+	height: 100%;
+	background: linear-gradient(90deg, #2196f3, #1976d2);
+	transition: width 0.3s ease;
+}
+
+.storage-text {
+	font-size: 12px;
+	color: #666;
+}
+
+.btn-sync,
+.btn-secondary {
+	width: 100%;
+	margin-top: 12px;
+}
+
+.sync-history {
+	overflow-x: auto;
+}
+
+.history-table {
+	width: 100%;
+	font-size: 12px;
+	border-collapse: collapse;
+}
+
+.history-table thead {
+	background-color: #f9f9f9;
+	border-bottom: 1px solid #ddd;
+}
+
+.history-table th {
+	padding: 8px;
+	text-align: left;
+	font-weight: 600;
+}
+
+.history-table td {
+	padding: 8px;
+	border-bottom: 1px solid #f0f0f0;
+}
+
+.history-table .status-badge {
+	padding: 2px 6px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	color: white;
+}
+
+.history-table .status-badge.success {
+	background-color: #4caf50;
+}
+
+.history-table .status-badge.failed {
+	background-color: #f44336;
+}
+
+.debug-info {
+	background-color: #f9f9f9;
+	padding: 12px;
+	border-radius: 4px;
+	font-family: monospace;
+	font-size: 11px;
+	color: #666;
+}
+
+.debug-info p {
+	margin-bottom: 6px;
+	word-break: break-all;
+}
+
+.debug-info p:last-child {
+	margin-bottom: 0;
+}
+
+.debug {
+	background-color: #fafafa;
+	border-left: 3px solid #999;
+}
+
+/* Modal for clear confirmation */
+
+.warning {
+	color: #f44336;
+	font-weight: 600;
+}
+
+@media (max-width: 768px) {
+	.settings {
+		margin: 0;
+	}
+
+	.settings-section {
+		margin-bottom: 12px;
+	}
+}

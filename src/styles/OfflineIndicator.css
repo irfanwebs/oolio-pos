@@ -1,0 +1,77 @@
+/* Offline Indicator */
+
+.offline-indicator {
+	position: relative;
+}
+
+.indicator-btn {
+	background-color: rgba(255, 255, 255, 0.2);
+	color: white;
+	padding: 8px 12px;
+	border-radius: 4px;
+	border: 2px solid;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	white-space: nowrap;
+	min-width: 120px;
+	font-size: 13px;
+}
+
+.indicator-btn:hover {
+	background-color: rgba(255, 255, 255, 0.3);
+}
+
+.indicator-icon {
+	font-size: 16px;
+}
+
+.indicator-text {
+	font-weight: 600;
+}
+
+.indicator-details {
+	position: absolute;
+	top: 100%;
+	right: 0;
+	background-color: white;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	padding: 12px;
+	margin-top: 8px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+	min-width: 220px;
+	z-index: 100;
+	color: #333;
+}
+
+.details-item {
+	padding: 8px 0;
+	border-bottom: 1px solid #f0f0f0;
+	font-size: 13px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.details-item:last-child {
+	border-bottom: none;
+	padding-bottom: 0;
+}
+
+.offline-message {
+	padding: 12px;
+	background-color: #fff9c4;
+	border-radius: 4px;
+	font-size: 12px;
+	color: #f57f17;
+	margin: 8px 0;
+	border-left: 3px solid #f57f17;
+}
+
+.btn-manual-sync {
+	margin-top: 12px;
+	padding: 8px;
+	font-size: 12px;
+	width: 100%;
+}
